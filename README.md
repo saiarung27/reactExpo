@@ -1,3 +1,9 @@
+> **Status: historical learning demo (2017), unmaintained.** This was a React/Redux
+> learning exercise built on the ReduxSimpleStarter starter of that era. Its
+> dependencies (React 0.14, webpack 1, Babel 6) are long past end of life and may
+> contain known vulnerabilities; do not use it as a basis for a production app.
+> The getting-started text below is the original starter text, kept as a record.
+
 # ReduxSimpleStarter
 
 Interested in learning [Redux](https://www.udemy.com/react-redux/)?
